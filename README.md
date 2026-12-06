@@ -49,7 +49,7 @@ I'm passionate about programming and building websites and applications. I enjoy
 </p>
 📌 My Projects
 
-Here are some projects I've built while learning C++:
+Here are some projects I've built:
 
 - 🏦 [Bank Management System](https://github.com/islamelkholy/Advanced-Bank)
 - 🏫 [School Management System](https://github.com/islamelkholy/C------School-System)
